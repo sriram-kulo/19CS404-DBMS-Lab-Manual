@@ -1,6 +1,6 @@
 # Experiment 7: PL/SQL – Variables, Control Structures and Loops
 ## Name: Sriram M
-## Reg.n0: 212225240154
+## Reg.no: 212225240154
 ## AIM
 To write and execute simple PL/SQL programs using variables, loops, and conditional statements.
 
